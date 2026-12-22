@@ -1,0 +1,108 @@
+{
+  "journals": [
+    [
+      1,
+      "0018-9340",
+      "IEEE Transactions on Computers"
+    ],
+    [
+      1,
+      "1474-0346",
+      "Advanced Engineering Informatics"
+    ],
+    [
+      2,
+      "0018-9251",
+      "IEEE Transactions on Aerospace and Electronic Systems"
+    ],
+    [
+      2,
+      "1270-9638",
+      "Aerospace Science and Technology"
+    ],
+    [
+      2,
+      "1000-9361",
+      "Chinese Journal of Aeronautics"
+    ],
+    [
+      3,
+      "0094-5765",
+      "Acta Astronautica"
+    ],
+    [
+      3,
+      "0273-1177",
+      "Advances in Space Research"
+    ]
+  ],
+  "keywords": {
+    "space": [
+      "satellite",
+      "spacecraft",
+      "cubesat"
+    ],
+    "group": [
+      "constellation",
+      "satellite cluster",
+      "cluster of satellites",
+      "satellite swarm",
+      "multi-satellite",
+      "multiple satellites",
+      "satellite network",
+      "satellite formation",
+      "multi-spacecraft",
+      "satellite fleet",
+      "satellites",
+      "distributed satellite"
+    ],
+    "task": [
+      "task allocation",
+      "task scheduling",
+      "task assignment",
+      "mission planning",
+      "mission scheduling",
+      "mission allocation",
+      "observation planning",
+      "observation scheduling",
+      "imaging scheduling",
+      "satellite scheduling",
+      "satellite tasking",
+      "task planning",
+      "target assignment",
+      "distributed scheduling",
+      "cooperative scheduling",
+      "scheduling",
+      "task offloading"
+    ],
+    "method": [
+      "q-learning",
+      "mappo",
+      "reinforcement learning",
+      "auction",
+      "genetic algorithm",
+      "mixed integer",
+      "heuristic",
+      "multi-agent",
+      "particle swarm",
+      "distributed scheduling"
+    ],
+    "hil": [
+      "hardware-in-the-loop",
+      "hil",
+      "testbed",
+      "test bed",
+      "semi-physical",
+      "processor-in-the-loop"
+    ]
+  },
+  "top_k": 8,
+  "lookback_days": 60,
+  "openalex_direct": true,
+  "llm": {
+    "enabled": true,
+    "key_env": "LLM_API_KEY",
+    "url": "",
+    "model": ""
+  }
+}
