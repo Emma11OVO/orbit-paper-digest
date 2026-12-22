@@ -40,7 +40,10 @@
     "space": [
       "satellite",
       "spacecraft",
-      "cubesat"
+      "cubesat",
+      "leo constellation",
+      "meo constellation",
+      "geo constellation"
     ],
     "group": [
       "constellation",
@@ -73,7 +76,14 @@
       "distributed scheduling",
       "cooperative scheduling",
       "scheduling",
-      "task offloading"
+      "task offloading",
+      "cooperative allocation",
+      "swarm planning",
+      "orbital transfer scheduling",
+      "mission assignment",
+      "distributed allocation",
+      "resource allocation",
+      "satellite task planning"
     ],
     "method": [
       "q-learning",
@@ -85,7 +95,13 @@
       "heuristic",
       "multi-agent",
       "particle swarm",
-      "distributed scheduling"
+      "distributed scheduling",
+      "genetic programming",
+      "proximal policy optimization",
+      "ant colony",
+      "multi-objective optimization",
+      "combinatorial optimization",
+      "deep q network"
     ],
     "hil": [
       "hardware-in-the-loop",
@@ -93,16 +109,13 @@
       "testbed",
       "test bed",
       "semi-physical",
-      "processor-in-the-loop"
+      "processor-in-the-loop",
+      "hardware in loop",
+      "hardware in the loop simulation",
+      "processor in loop",
+      "semi physical simulation"
     ]
   },
-  "top_k": 8,
-  "lookback_days": 60,
-  "openalex_direct": true,
-  "llm": {
-    "enabled": true,
-    "key_env": "LLM_API_KEY",
-    "url": "",
-    "model": ""
-  }
+  "lookback_days": 365,
+  "openalex_direct": true
 }

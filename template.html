@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星座集群卫星任务分配 · 论文早报</title>
+<link href="@@base@@style.css" rel="stylesheet"></head>
+<body>
+<header><div class="wrap bar"><a class="logo" href="@@base@@index.html"><svg viewBox="0 0 44 44" width="37" fill="none" stroke="currentColor" stroke-width="2"><circle cx="22" cy="22" r="15"/><ellipse rx="22" ry="6" cx="22" cy="22" transform="rotate(-38 22 22)"/><circle cx="33" cy="12" r="3" fill="#ee873c" stroke="none"/></svg>轨道文献 <small>ORBIT DIGEST</small></a>
+<div class="right"><a target="_blank" rel="noreferrer" href="https://webvpn.xju.edu.cn:8040/">新疆大学 WebVPN ↗</a><details id="archive"><summary>往期早报</summary><div id="dates"></div></details></div></div></header>
+<section class="hero"><div class="wrap">
+<div class="kicker" id="stamp"></div><h1>星座集群卫星任务分配<span>论文早报</span></h1>
+<div id="stats"></div>
+</div></section>
+<div class="wrap">
+<nav id="tabs" aria-label="文献分类"></nav>
+<div class="layout">
+<aside><div class="asideTitle"><strong>筛选文献</strong><button id="toggle" aria-expanded="false">展开筛选 ＋</button><button id="reset">重置</button></div>
+<label>目标期刊<select id="journal"><option value="">全部期刊</option></select></label>
+<label>期刊层级<select id="tier"><option value="">全部层级</option><option value="1">Tier 1</option><option value="2">Tier 2</option><option value="3">Tier 3</option></select></label>
+<label>发表日期<input type="date" id="start" aria-label="起始日期"></label>
+<label class="to">至<input type="date" id="end" aria-label="结束日期"></label>
+<label class="oa"><input type="checkbox" id="oa"> 仅看开放获取</label>
+<hr><details open><summary>筛选说明</summary><p id="rules"></p><p>分类可重叠。半物理标记包括试验台等线索，需查阅原文核实。星标仅保存在当前浏览器。</p></details>
+</aside>
+<main>
+<div class="controls"><label class="search"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" placeholder="搜索中英文标题、方法、DOI…" aria-label="搜索文献"></label>
+<select id="sort" aria-label="排序"><option value="rank">层级与相关性</option><option value="latest">最新发表优先</option><option value="first">最新收录优先</option></select></div>
+<div class="result"><span id="count" aria-live="polite"></span><button id="clear" hidden>清空筛选</button></div>
+<section id="list"></section><div id="pagination"></div>
+</main></div>
+<footer>数据来自 OpenAlex 与 Crossref。校外访问订阅全文请先在同一浏览器登录新疆大学 WebVPN。<br>中文导读仅供选文参考，研究结论以原文为准。</footer>
+</div>
+<script type="application/json" id="db">@@data@@</script>
+<script src="@@base@@access.js"></script><script src="@@base@@app.js"></script>
+</body></html>
