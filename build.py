@@ -42,7 +42,16 @@ def build():
     dest=ROOT/'public'
     dest.mkdir(exist_ok=True)
     shutil.copyfile(ROOT/'links.js',dest/'links.js')
-    (dest/'index.html').write_text(page,encoding='utf8')
+    archive = dest/'archive'
+    archive.mkdir(exist_ok=True)
+    (archive/f'{end}.html').write_text(
+        page.replace('<nav>', '<nav><a href="../index.html">返回最新一期</a>').replace(
+            'src="links.js"', 'src="../links.js"'), encoding='utf8')
+    dates = sorted((p.stem for p in archive.glob('????-??-??.html')
+                    if re.fullmatch(r'\d{4}-\d{2}-\d{2}', p.stem)), reverse=True)
+    links = '　'.join(f'<a href="archive/{day}.html">{day}</a>' for day in dates)
+    history = '<details style="margin:12px 0"><summary>按日期查看早报</summary>'+links+'</details>'
+    (dest/'index.html').write_text(page.replace('<main>',history+'<main>'),encoding='utf8')
     print(start,end,len(rows),'records,',len(items),'papers')
 
 if __name__=='__main__':
