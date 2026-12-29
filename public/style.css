@@ -11,3 +11,5 @@
  .hero .wrap{background-size:auto 80%}
 }
 @media(max-width:640px){.hero .wrap{background-position:right -122px bottom;background-size:auto 72%}.kicker{font-size:11px}}
+
+aside select{max-width:100%;text-overflow:ellipsis}aside details+details{margin-top:14px}nav{column-gap:clamp(12px,2vw,34px)}

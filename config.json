@@ -11,6 +11,26 @@
       "Advanced Engineering Informatics"
     ],
     [
+      1,
+      "1536-1233",
+      "IEEE Transactions on Mobile Computing"
+    ],
+    [
+      1,
+      "0733-8716",
+      "IEEE Journal on Selected Areas in Communications"
+    ],
+    [
+      1,
+      "1045-9219",
+      "IEEE Transactions on Parallel and Distributed Systems"
+    ],
+    [
+      1,
+      "0028-0836",
+      "Nature"
+    ],
+    [
       2,
       "0018-9251",
       "IEEE Transactions on Aerospace and Electronic Systems"
@@ -26,6 +46,41 @@
       "Chinese Journal of Aeronautics"
     ],
     [
+      2,
+      "2327-4662",
+      "IEEE Internet of Things Journal"
+    ],
+    [
+      2,
+      "2332-7731",
+      "IEEE Transactions on Cognitive Communications and Networking"
+    ],
+    [
+      2,
+      "0018-9545",
+      "IEEE Transactions on Vehicular Technology"
+    ],
+    [
+      2,
+      "1536-1276",
+      "IEEE Transactions on Wireless Communications"
+    ],
+    [
+      2,
+      "0090-6778",
+      "IEEE Transactions on Communications"
+    ],
+    [
+      2,
+      "0196-2892",
+      "IEEE Transactions on Geoscience and Remote Sensing"
+    ],
+    [
+      2,
+      "0167-739X",
+      "Future Generation Computer Systems"
+    ],
+    [
       3,
       "0094-5765",
       "Acta Astronautica"
@@ -34,6 +89,11 @@
       3,
       "0273-1177",
       "Advances in Space Research"
+    ],
+    [
+      3,
+      "1386-7857",
+      "Cluster Computing"
     ]
   ],
   "keywords": {
@@ -43,7 +103,15 @@
       "cubesat",
       "leo constellation",
       "meo constellation",
-      "geo constellation"
+      "geo constellation",
+      "multisatellite",
+      "multisatellite systems",
+      "spaceborne",
+      "nanosatellite",
+      "smallsat",
+      "low earth orbit",
+      "non terrestrial network",
+      "earth observation satellite"
     ],
     "group": [
       "constellation",
@@ -83,7 +151,27 @@
       "mission assignment",
       "distributed allocation",
       "resource allocation",
-      "satellite task planning"
+      "satellite task planning",
+      "computation offloading",
+      "computing offloading",
+      "task placement",
+      "target allocation",
+      "service placement",
+      "observation request",
+      "task reallocation",
+      "task distribution",
+      "task dispatching",
+      "mission replanning",
+      "task partitioning",
+      "observation tasking",
+      "imaging planning",
+      "task coordination",
+      "task orchestration",
+      "task execution",
+      "task migration",
+      "computation scheduling",
+      "task matching",
+      "task mapping"
     ],
     "method": [
       "q-learning",
